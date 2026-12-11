@@ -1,0 +1,11 @@
+User Story ID: US07
+Title: Email Verification
+
+User Story:
+As a new user, I want to verify my email address so that the system can confirm my account.
+
+Acceptance Criteria:
+1. The system sends a verification link to the user's email.
+2. The user can open the verification link.
+3. The system validates the verification link.
+4. The system confirms successful email verification.
