@@ -1,0 +1,10 @@
+User Story ID: US01
+Title: User Registration
+
+User Story:
+As a new user, I want to create an account so that I can use Re-Cycle Hub.
+
+Acceptance Criteria:
+1. The user can enter registration information.
+2. The user can submit the registration form.
+3. The system validates the submitted information.
