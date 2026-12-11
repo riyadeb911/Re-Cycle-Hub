@@ -1,0 +1,11 @@
+User Story ID: US02
+Title: User Login
+
+User Story:
+As a registered user, I want to log in to my account so that I can access Re-Cycle Hub.
+
+Acceptance Criteria:
+1. The user can enter their email and password.
+2. The system validates the login information.
+3. The user can access the dashboard after successful login.
+4. The system displays an error message for invalid credentials.
