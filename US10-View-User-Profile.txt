@@ -1,0 +1,11 @@
+User Story ID: US10
+Title: View User Profile
+
+User Story:
+As a registered user, I want to view my profile so that I can check my saved information.
+
+Acceptance Criteria:
+1. The user can open their profile page.
+2. The system displays the user's saved information.
+3. The profile information is displayed in a readable format.
+4. The user can navigate back to the dashboard.
