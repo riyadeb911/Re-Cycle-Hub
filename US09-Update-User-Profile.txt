@@ -1,0 +1,11 @@
+User Story ID: US09
+Title: Update User Profile
+
+User Story:
+As a registered user, I want to update my profile so that my information remains up to date.
+
+Acceptance Criteria:
+1. The user can open the Update Profile page.
+2. The system displays the user's existing information.
+3. The user can edit and save their information.
+4. The system confirms that the profile has been updated.
