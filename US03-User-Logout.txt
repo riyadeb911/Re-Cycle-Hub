@@ -1,0 +1,11 @@
+User Story ID: US03
+Title: User Logout
+
+User Story:
+As a logged-in user, I want to log out of my account so that my account remains secure.
+
+Acceptance Criteria:
+1. The user can find the logout option.
+2. The user can log out successfully.
+3. The system ends the user's session.
+4. The user is redirected to the login page.
