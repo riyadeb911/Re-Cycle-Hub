@@ -1,0 +1,11 @@
+User Story ID: US08
+Title: Create User Profile
+
+User Story:
+As a registered user, I want to create my profile so that I can provide my information on Re-Cycle Hub.
+
+Acceptance Criteria:
+1. The user can open the Create Profile page.
+2. The user can enter their name and contact information.
+3. The user can submit the profile information.
+4. The system saves the profile and displays a success message.
