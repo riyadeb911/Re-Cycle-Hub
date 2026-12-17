@@ -1,0 +1,10 @@
+User Story ID: US48
+Title: View Recycling History
+
+User Story:
+As a registered user, I want to view my recycling history so that I can see my past recycling activities.
+
+Acceptance Criteria:
+1. The user can view completed recycling records.
+2. Each record shows item and date details.
+3. The history is shown in order.

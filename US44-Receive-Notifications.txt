@@ -1,0 +1,10 @@
+User Story ID: US44
+Title: Receive Notifications
+
+User Story:
+As a registered user, I want to receive notifications so that I can stay updated about my requests.
+
+Acceptance Criteria:
+1. The system sends notifications to the user.
+2. Notifications are shown to the user.
+3. The user receives updates about request changes.

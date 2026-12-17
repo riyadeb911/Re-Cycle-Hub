@@ -1,0 +1,10 @@
+User Story ID: US45
+Title: View Notifications
+
+User Story:
+As a registered user, I want to view my notifications so that I can read important updates.
+
+Acceptance Criteria:
+1. The user can open the notification list.
+2. Notifications show their message and time.
+3. The user can view notification details.

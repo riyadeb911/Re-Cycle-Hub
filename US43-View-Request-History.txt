@@ -1,0 +1,10 @@
+User Story ID: US43
+Title: View Request History
+
+User Story:
+As a registered user, I want to view my request history so that I can see my previous recycling requests.
+
+Acceptance Criteria:
+1. The user can view past requests.
+2. Each request shows its status.
+3. The history is shown in order.

@@ -1,0 +1,10 @@
+User Story ID: US46
+Title: Mark Notifications as Read
+
+User Story:
+As a registered user, I want to mark notifications as read so that I can manage my notifications easily.
+
+Acceptance Criteria:
+1. The user can select a notification.
+2. The notification is marked as read.
+3. The unread count updates.

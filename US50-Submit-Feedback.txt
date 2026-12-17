@@ -1,0 +1,10 @@
+User Story ID: US50
+Title: Submit Feedback
+
+User Story:
+As a registered user, I want to submit feedback so that I can share my opinion about the service.
+
+Acceptance Criteria:
+1. The user can write feedback.
+2. The user can submit the feedback.
+3. The system saves the submitted feedback.
