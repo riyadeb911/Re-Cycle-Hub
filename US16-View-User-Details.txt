@@ -1,0 +1,10 @@
+User Story ID: US16
+Title: View User Details
+
+User Story:
+As an admin, I want to view user details so that I can check a specific user's information.
+
+Acceptance Criteria:
+1. The admin can select a user.
+2. The system shows user details.
+3. The admin can go back to the user list.

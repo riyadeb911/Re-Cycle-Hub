@@ -1,0 +1,10 @@
+User Story ID: US12
+Title: Update Contact Information
+
+User Story:
+As a registered user, I want to update my contact information so that my contact details stay correct.
+
+Acceptance Criteria:
+1. The user can edit contact information.
+2. The user can save the changes.
+3. The system updates the information.

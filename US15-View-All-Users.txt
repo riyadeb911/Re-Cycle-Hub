@@ -1,0 +1,10 @@
+User Story ID: US15
+Title: View All Users
+
+User Story:
+As an admin, I want to view all users so that I can manage the system users.
+
+Acceptance Criteria:
+1. The admin can view the user list.
+2. Users are shown with basic information.
+3. The admin can open user details.

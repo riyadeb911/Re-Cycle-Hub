@@ -1,0 +1,10 @@
+User Story ID: US14
+Title: View User Dashboard
+
+User Story:
+As a registered user, I want to view my dashboard so that I can see my activities in one place.
+
+Acceptance Criteria:
+1. The user can open the dashboard.
+2. The dashboard shows user activity summary.
+3. The user can navigate to other features.

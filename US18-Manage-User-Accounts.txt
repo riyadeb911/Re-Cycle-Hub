@@ -1,0 +1,10 @@
+User Story ID: US18
+Title: Manage User Accounts
+
+User Story:
+As an admin, I want to manage user accounts so that I can keep user accounts under control.
+
+Acceptance Criteria:
+1. The admin can view user accounts.
+2. The admin can update account status.
+3. The system saves the changes.

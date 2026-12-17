@@ -1,0 +1,10 @@
+User Story ID: US20
+Title: Activate User Account
+
+User Story:
+As an admin, I want to activate a user account so that the user can use the system again.
+
+Acceptance Criteria:
+1. The admin can select an inactive account.
+2. The admin can activate the account.
+3. The system updates the account status.
