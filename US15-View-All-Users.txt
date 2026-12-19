@@ -8,3 +8,4 @@ Acceptance Criteria:
 1. The admin can view the user list.
 2. Users are shown with basic information.
 3. The admin can open user details.
+Status: In Testing
