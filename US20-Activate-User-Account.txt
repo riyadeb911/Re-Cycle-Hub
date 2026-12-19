@@ -8,3 +8,4 @@ Acceptance Criteria:
 1. The admin can select an inactive account.
 2. The admin can activate the account.
 3. The system updates the account status.
+ Status: In Progress
