@@ -8,3 +8,4 @@ Acceptance Criteria:
 1. The user can select a picture.
 2. The user can upload the picture.
 3. The picture is shown on the profile.
+Priority:Medium
