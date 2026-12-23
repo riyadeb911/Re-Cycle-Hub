@@ -1,0 +1,4 @@
+User Story ID: US27
+Title: View Item Details
+User Story:
+As an individual user, I want to view item details so that I can get complete information about a recyclable item.
