@@ -1,0 +1,4 @@
+User Story ID: US26
+Title: Delete Recyclable Item
+User Story:
+As a system administrator, I want to delete recyclable items so that outdated or unwanted items can be removed from the system.
