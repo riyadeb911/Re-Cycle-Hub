@@ -1,0 +1,13 @@
+User Story ID: US33
+Title: View Available Items
+
+User Role: Registered User
+
+User Story:
+As a registered user, I want to view available recyclable items so that I can choose items that are open for recycling requests.
+
+Acceptance Criteria:
+1. The system displays items marked as Available.
+2. Each item shows its name, category, image if provided, quantity, location, and availability status.
+3. The user can open an item to view its details.
+4. Items marked Unavailable cannot be requested as available items.
