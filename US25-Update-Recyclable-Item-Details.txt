@@ -1,0 +1,4 @@
+User Story ID: US25
+Title: Update Recyclable Item Details
+User Story:
+As a system administrator, I want to update recyclable item details so that the information remains accurate and up to date.
