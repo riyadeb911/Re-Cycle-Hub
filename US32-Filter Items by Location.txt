@@ -1,0 +1,13 @@
+User Story ID: US32
+Title: Filter Items by Location
+
+User Role: Registered User
+
+User Story:
+As a registered user, I want to filter recyclable items by location so that I can find items available near me.
+
+Acceptance Criteria:
+1. The user can enter or select a location.
+2. The user can select a search distance or area when available.
+3. After applying the filter, the system displays items matching the selected location and distance.
+4. The user can clear the location filter.
