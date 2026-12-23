@@ -1,0 +1,14 @@
+User Story ID: US40
+Title: Cancel Recycling Request
+
+User Role: Registered User
+
+User Story:
+As a registered user, I want to cancel my pending recycling request so that I can withdraw a request I no longer need.
+
+Acceptance Criteria:
+1. The system displays the user's own recycling requests and their statuses.
+2. The user can cancel a request that is still Pending.
+3. The system asks the user to confirm cancellation.
+4. After confirmation, the request status changes to Cancelled.
+5. The user cannot cancel a request that has already been Approved or Rejected.
