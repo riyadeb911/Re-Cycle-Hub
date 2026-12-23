@@ -1,0 +1,4 @@
+User Story ID: US28
+Title: Upload Item Image
+User Story:
+As a system administrator, I want to upload images of recyclable items so that users can visually identify the items.
