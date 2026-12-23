@@ -1,0 +1,14 @@
+User Story ID: US38
+Title: Approve Recycling Request
+
+User Role: Admin
+
+User Story:
+As an admin, I want to approve a recycling request so that a valid request can proceed.
+
+Acceptance Criteria:
+1. The admin can approve a request that is awaiting review.
+2. The system asks for confirmation before approval.
+3. After confirmation, the request status changes to Approved.
+4. The updated status appears in the request details and request list.
+5. The requester is informed that the request has been approved.
