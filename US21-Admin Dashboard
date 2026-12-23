@@ -1,1 +1,4 @@
-arthy
+User Story ID: US21
+Title: Deactivate User Account
+User Story:
+As a system administrator, I want to deactivate a user account so that inactive or inappropriate accounts can be restricted from accessing Re-Cycle Hub.
