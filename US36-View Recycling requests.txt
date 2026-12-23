@@ -1,0 +1,13 @@
+User Story ID: US36
+Title: View Recycling Requests
+
+User Role: Admin
+
+User Story:
+As an admin, I want to view recycling requests so that I can monitor and manage requests submitted by users.
+
+Acceptance Criteria:
+1. The system displays submitted recycling requests to the admin.
+2. Each request shows its request ID, item, requester, submission date, and current status.
+3. The admin can distinguish Pending, Approved, and Rejected requests.
+4. The admin can open a request to view its details.
