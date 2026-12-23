@@ -1,0 +1,13 @@
+User Story ID: US31
+Title: Filter Items by Category
+
+User Role: Registered User
+
+User Story:
+As a registered user, I want to filter recyclable items by category so that I can quickly find the types of items I am interested in.
+
+Acceptance Criteria:
+1. The system displays available categories such as Plastic, Paper, Metal, Glass, and Electronics.
+2. The user can select one or more categories.
+3. The system displays only items matching the selected categories.
+4. The user can clear the filters to return to the full item list.
