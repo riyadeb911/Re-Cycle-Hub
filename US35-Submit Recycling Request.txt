@@ -1,0 +1,14 @@
+User Story ID: US35
+Title: Submit Recycling Request
+
+User Role: Registered User
+
+User Story:
+As a registered user, I want to submit a recycling request for an available item so that I can arrange to collect or recycle it.
+
+Acceptance Criteria:
+1. The user can start a request from an Available item's details page.
+2. The system displays the selected item's details before submission.
+3. The user can enter required information such as quantity and preferred pickup date.
+4. The system validates required information before submission.
+5. After successful submission, the request is created with Pending status and a confirmation is displayed.
