@@ -1,0 +1,4 @@
+User Story ID: US29
+Title: Categorize Recyclable Items
+User Story:
+As a system administrator, I want to categorize recyclable items so that items can be organized into appropriate categories.
