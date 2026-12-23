@@ -1,0 +1,14 @@
+User Story ID: US39
+Title: Reject Recycling Request
+
+User Role: Admin
+
+User Story:
+As an admin, I want to reject a recycling request so that requests that cannot be fulfilled are not approved.
+
+Acceptance Criteria:
+1. The admin can reject a request that is awaiting review.
+2. The admin can provide a reason for rejection.
+3. The system asks for confirmation before rejection.
+4. After confirmation, the request status changes to Rejected and the reason is saved.
+5. The requester is informed of the rejection and its reason.
