@@ -1,0 +1,13 @@
+User Story ID: US37
+Title: View Request Details
+
+User Role: Admin
+
+User Story:
+As an admin, I want to view the details of a recycling request so that I can review the information before making a decision.
+
+Acceptance Criteria:
+1. The admin can select a request from the request list.
+2. The system displays the request ID, item information, requested quantity, requester information, location, and preferred pickup date when provided.
+3. The current request status is displayed.
+4. The admin can return to the request list.
