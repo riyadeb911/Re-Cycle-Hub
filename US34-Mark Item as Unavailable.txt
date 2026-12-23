@@ -1,0 +1,14 @@
+User Story ID: US34
+Title: Mark Item as Unavailable
+
+User Role: Registered User
+
+User Story:
+As a registered user who manages a listed item, I want to mark that item as unavailable so that other users do not request an item that is no longer available.
+
+Acceptance Criteria:
+1. The item owner can select an item they have listed.
+2. The user can choose the Mark as Unavailable option.
+3. The system asks the user to confirm the change.
+4. After confirmation, the item status changes to Unavailable.
+5. Other users cannot submit new requests for that unavailable item.
